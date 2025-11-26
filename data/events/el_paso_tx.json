@@ -1,0 +1,66 @@
+{
+    "tenant_id": "el_paso_tx",
+    "source": "https://events.elpasotexas.gov/",
+    "notes": "This calendar includes city-sponsored community events, museum exhibitions, holiday celebrations, and cultural programming. Penny can summarize and filter by audience or interest. All event times are in ISO 8601 UTC format.",
+    "event_categories": [
+        "public_festivals_outdoor",
+        "cultural_events",
+        "holiday_celebrations_outdoor",
+        "museum_exhibits_indoor",
+        "recreation_programs"
+    ],
+    "how_to_access": {
+        "general": "Residents can visit the city's event portal to browse upcoming events. Penny summarizes and filters highlights by interest or date.",
+        "calendar_link": "https://events.elpasotexas.gov/"
+    },
+    "events": [
+        {
+            "event_id": "ELP_HOLI_1207",
+            "name": "WinterFest in Downtown El Paso (Lights & Rink)",
+            "description": "Enjoy a festive winter wonderland with lights, music, ice skating (at Convention Center Plaza), and food trucks. Primarily an outdoor celebration.",
+            "start_time": "2025-12-07T17:00:00Z",
+            "end_time": "2025-12-07T23:00:00Z",
+            "location": {
+                "name": "San Jacinto Plaza",
+                "address": "111 W Mills Ave, El Paso, TX 79901",
+                "latitude": 31.7597,
+                "longitude": -106.4886
+            },
+            "category": "holiday_celebrations_outdoor",
+            "url": "https://www.epwinterfest.com/",
+            "is_paid": false
+        },
+        {
+            "event_id": "ELP_FEST_0118",
+            "name": "Sun City Craft Beer Festival",
+            "description": "Sample beers from over 50 local and national breweries, with live music and food vendors. Must be 21+ to enter. Held mostly outdoors on the plaza.",
+            "start_time": "2026-01-18T13:00:00Z",
+            "end_time": "2026-01-18T19:00:00Z",
+            "location": {
+                "name": "Convention Center Plaza",
+                "address": "1 Civic Center Plaza, El Paso, TX 79901",
+                "latitude": 31.7575,
+                "longitude": -106.4947
+            },
+            "category": "cultural_events",
+            "url": "https://events.elpasotexas.gov/",
+            "is_paid": true
+        },
+        {
+            "event_id": "ELP_CULT_0209",
+            "name": "Chamizal National Memorial Cultural Celebration",
+            "description": "A celebration of El Paso's multicultural roots with dance, music, and artisan markets. Held at the Memorial grounds.",
+            "start_time": "2026-02-09T10:00:00Z",
+            "end_time": "2026-02-09T16:00:00Z",
+            "location": {
+                "name": "Chamizal National Memorial",
+                "address": "800 S San Marcial St, El Paso, TX 79905",
+                "latitude": 31.7677,
+                "longitude": -106.4580
+            },
+            "category": "public_festivals_outdoor",
+            "url": "https://www.nps.gov/cham/",
+            "is_paid": false
+        }
+    ]
+}

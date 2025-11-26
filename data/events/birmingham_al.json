@@ -1,0 +1,55 @@
+{
+    "tenant_id": "birmingham_al",
+    "source": "https://www.birminghamal.gov/events",
+    "notes": "This file will cache upcoming Birmingham events. Pull from official city calendar or partner feeds. Keep data updated and rotate out expired entries. All times are in ISO 8601 UTC format.",
+    "events": [
+        {
+            "event_id": "BHM_MUSEUM_401",
+            "name": "Birmingham Civil Rights Institute Tour",
+            "description": "A self guided tour through the history of the Civil Rights Movement. An indoor event suitable for all weather.",
+            "start_time": "2025-11-20T14:00:00Z",
+            "end_time": "2025-11-20T17:00:00Z",
+            "location": {
+                "name": "Birmingham Civil Rights Institute",
+                "address": "520 16th St N, Birmingham, AL 35203",
+                "latitude": 33.5188,
+                "longitude": -86.8143
+            },
+            "category": "indoor_civic",
+            "url": "https://www.bcri.org/",
+            "is_paid": true
+        },
+        {
+            "event_id": "BHM_PARK_502",
+            "name": "Railroad Park Yoga and Fitness Morning",
+            "description": "Free outdoor yoga session hosted on the lawn. Participants must bring their own mat and dress for the weather.",
+            "start_time": "2025-11-22T07:30:00Z",
+            "end_time": "2025-11-22T08:30:00Z",
+            "location": {
+                "name": "Railroad Park",
+                "address": "1600 1st Ave S, Birmingham, AL 35233",
+                "latitude": 33.5097,
+                "longitude": -86.8041
+            },
+            "category": "outdoor_fitness",
+            "url": "https://www.railroadpark.org/events",
+            "is_paid": false
+        },
+        {
+            "event_id": "BHM_FOOD_603",
+            "name": "Pepper Place Market",
+            "description": "Birmingham's premier farmers market, offering fresh produce, local foods, and artisanal goods. Large outdoor venue.",
+            "start_time": "2025-11-23T07:00:00Z",
+            "end_time": "2025-11-23T12:00:00Z",
+            "location": {
+                "name": "Pepper Place",
+                "address": "2829 2nd Ave S, Birmingham, AL 35233",
+                "latitude": 33.5173,
+                "longitude": -86.7915
+            },
+            "category": "outdoor_market",
+            "url": "https://www.pepperplacemarket.com/",
+            "is_paid": false
+        }
+    ]
+}

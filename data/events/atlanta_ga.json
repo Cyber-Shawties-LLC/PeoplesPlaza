@@ -1,0 +1,55 @@
+{
+    "tenant_id": "atlanta_ga",
+    "source": "https://www.atlantaga.gov/i-want-to-/advanced-components/event-list-view",
+    "notes": "Use this file to cache upcoming Atlanta events from the official city calendar or trusted partners. Keep entries current and remove past events regularly. All times are in ISO 8601 UTC format.",
+    "events": [
+        {
+            "event_id": "ATL_PARK_101",
+            "name": "Piedmont Park Farmer's Market",
+            "description": "Weekly market featuring local produce, artisan foods, and community vendors. Held outdoors, rain or shine.",
+            "start_time": "2025-11-23T08:00:00Z",
+            "end_time": "2025-11-23T12:00:00Z",
+            "location": {
+                "name": "Piedmont Park, Green Meadow",
+                "address": "1342 Piedmont Ave NE, Atlanta, GA 30309",
+                "latitude": 33.7915,
+                "longitude": -84.3734
+            },
+            "category": "outdoor_market",
+            "url": "https://www.piedmontpark.org/market/",
+            "is_paid": false
+        },
+        {
+            "event_id": "ATL_TOWN_205",
+            "name": "City Council Town Hall Meeting on Zoning",
+            "description": "Public forum to discuss proposed changes to residential and commercial zoning ordinances in District 5.",
+            "start_time": "2025-11-25T18:30:00Z",
+            "end_time": "2025-11-25T20:00:00Z",
+            "location": {
+                "name": "Atlanta City Hall, Council Chambers",
+                "address": "55 Trinity Ave SW, Atlanta, GA 30303",
+                "latitude": 33.7547,
+                "longitude": -84.3912
+            },
+            "category": "indoor_civic",
+            "url": "https://www.atlantaga.gov/meetings",
+            "is_paid": false
+        },
+        {
+            "event_id": "ATL_ARTS_310",
+            "name": "High Museum Free Admission Day",
+            "description": "Enjoy free admission to all exhibits at the High Museum of Art. Perfect for a rainy day.",
+            "start_time": "2025-11-28T10:00:00Z",
+            "end_time": "2025-11-28T17:00:00Z",
+            "location": {
+                "name": "High Museum of Art",
+                "address": "1280 Peachtree St NE, Atlanta, GA 30309",
+                "latitude": 33.7909,
+                "longitude": -84.3837
+            },
+            "category": "indoor_leisure",
+            "url": "https://high.org/visit/",
+            "is_paid": true
+        }
+    ]
+}

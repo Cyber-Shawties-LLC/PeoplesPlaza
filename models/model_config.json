@@ -1,0 +1,27 @@
+{
+    "penny-core-agent": {
+      "model_name": "google/gemma-7b-it",
+      "task": "text-generation",
+      "endpoint": "local"
+    },
+    "penny-doc-agent": {
+      "model_name": "microsoft/layoutlmv3-base",
+      "task": "pdf-extraction",
+      "endpoint": "local"
+    },
+    "penny-translate-agent": {
+      "model_name": "facebook/nllb-200-distilled-600M",
+      "task": "translation",
+      "endpoint": "local"
+    },
+    "penny-sentiment-agent": {
+      "model_name": "cardiffnlp/twitter-roberta-base-sentiment",
+      "task": "sentiment-analysis",
+      "endpoint": "local"
+    },
+    "penny-bias-checker": {
+      "model_name": "facebook/bart-large-mnli",
+      "task": "bias-detection",
+      "endpoint": "local"
+    }
+  }  
